@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #02152b;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container{
+    background-color: rgb(224, 219, 231);
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+h1{
+    text-align: center;
+    color: #131e2b;
+    margin-bottom: 20px;
+}
+.subtitle{
+    text-align: center;
+    color: #151524;
+    margin-bottom: 20px;
+}
+
+label{
+    display: block;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 8px;
+}
+
+input, select{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #aea8a8;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+input:focus, select:focus{
+    border: 1px solid #243b55;
+    box-shadow: 0 0 5px rgba(36, 59, 85, 0.3);
+    outline: none;
+}
+
+button{
+    width: 100%;
+    padding: 13px;
+    background-color: #243b55;
+    color: white;
+    border-radius: 7px;
+    font-weight: bold;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #e76f20;
+}
+
+.signup-link{
+    text-align: center;
+    margin-top: 20px;
+    color: #151524;
+}
+
+.signup-link a{
+    color: #243b55;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.signup-link a:hover{
+    color: #e76f20;
+}
