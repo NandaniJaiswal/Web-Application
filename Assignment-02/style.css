@@ -1,0 +1,172 @@
+* 
+{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #eaf0f6;
+    color: #333333;
+}
+
+h1, h2, h3 {
+    color: #1e3a5f;
+}
+
+h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+h2 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+/* ---------- Header and navigation ---------- */
+header {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    color: white;
+}
+
+.tagline {
+    margin: 10px 0 20px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: white;
+    color: #1e3a5f;
+}
+
+/* ---------- Main area and section cards ---------- */
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: white;
+    border: 1px solid #c9d6e3;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+section:hover {
+    border-color: #1e3a5f;
+}
+
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 60%;
+    border: 3px solid #49425e;
+}
+
+a {
+    color: #1e5fa8;
+}
+
+/* ---------- Hobbies and goals side by side ---------- */
+.lists {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.list-box {
+    flex: 1 1 250px;
+}
+
+/* ---------- Table ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #c9d6e3;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #1e3a5f;
+    color: white;
+}
+
+/* ---------- Form ---------- */
+.form-row label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.field {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #999999;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.field:focus {
+    border-color: #1e3a5f;
+    background-color: #f0f6ff;
+    outline: none;
+}
+
+fieldset {
+    border: 1px solid #999999;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.send-btn {
+    background-color: #1e3a5f;
+    color: rgb(43, 30, 71);
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.send-btn:hover {
+    background-color: #2f5f96;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background-color: #d6e0ef;
+    text-align: center;
+    padding: 15px;
+}
