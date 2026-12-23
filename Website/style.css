@@ -72,7 +72,6 @@ header {
 }
 
 
-/* ---------- Hero Section ---------- */
 
 .hero {
     min-height: 400px;
@@ -81,7 +80,7 @@ header {
         rgba(0, 0, 0, 0.55),
         rgba(0, 0, 0, 0.55)
     ),
-    url("Background.jpg") center/cover no-repeat;
+    url("Images/Background.jpg") center/cover no-repeat;
 
     display: flex;
     align-items: center;
@@ -114,8 +113,6 @@ header {
     background-color: #68452d;
 }
 
-
-/* ---------- Categories Section ---------- */
 
 .categories {
     padding: 50px 8%;
@@ -151,8 +148,6 @@ header {
     color: white;
 }
 
-
-/* ---------- Books Section ---------- */
 
 .books {
     padding: 40px 8% 60px;
@@ -217,9 +212,6 @@ header {
     background-color: #68452d;
 }
 
-
-/* ---------- About Section ---------- */
-
 .about {
     background-color: #f3e7dc;
     padding: 55px 8%;
@@ -234,8 +226,6 @@ header {
 }
 
 
-/* ---------- Contact Section ---------- */
-
 .contact {
     padding: 50px 8%;
     text-align: center;
@@ -246,18 +236,12 @@ header {
     margin-bottom: 12px;
 }
 
-
-/* ---------- Footer ---------- */
-
 footer {
     background-color: #8b5e3c;
     color: white;
     padding: 20px;
     text-align: center;
 }
-
-
-/* ---------- Login and Sign Up Popup ---------- */
 
 dialog {
     width: 90%;
@@ -285,9 +269,6 @@ dialog h2 {
     margin-bottom: 25px;
 }
 
-
-/* ---------- Close Button ---------- */
-
 .close-button {
     display: block;
     margin-left: auto;
@@ -302,18 +283,12 @@ dialog h2 {
     color: #68452d;
 }
 
-
-/* ---------- Form Labels ---------- */
-
 dialog form label {
     display: block;
     font-weight: bold;
     margin-bottom: 6px;
     font-size: 14px;
 }
-
-
-/* ---------- Form Input Fields ---------- */
 
 dialog form input {
     width: 100%;
@@ -328,9 +303,6 @@ dialog form input:focus {
     outline: 2px solid #8b5e3c;
     border-color: #8b5e3c;
 }
-
-
-/* ---------- Form Buttons ---------- */
 
 dialog form button {
     width: 100%;
@@ -348,8 +320,6 @@ dialog form button:hover {
 }
 
 
-/* ---------- Login and Sign Up Links ---------- */
-
 .switch-text {
     text-align: center;
     margin-top: 20px;
@@ -366,9 +336,6 @@ dialog form button:hover {
 .switch-text a:hover {
     text-decoration: underline;
 }
-
-
-/* ---------- Responsive Design ---------- */
 
 @media (max-width: 768px) {
 
