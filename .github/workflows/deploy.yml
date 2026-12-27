@@ -30,10 +30,10 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload RecipeNest folder
+      - name: Upload Glow-Cart folder
         uses: actions/upload-pages-artifact@v4
         with:
-          path: './Website'
+          path: './Glow-Cart'
 
       - name: Deploy to GitHub Pages
         id: deployment
